@@ -1,23 +1,43 @@
-# Margin
+# Margin for Mac
 
-Margin is a Markdown notebook in the macOS menu bar. Press ⌃⌥N from any app and a panel drops down with one field: type to find a note, press Return to open it or create it, and write. Every note is a plain `.md` file in a folder you pick, so Obsidian, git, iCloud Drive and any other editor keep working on the same files.
+Margin is a Markdown notebook for **macOS 26 Tahoe or later**. Press **Control-Option-N** in any app to find or write a note. Margin saves your notes in a folder you choose, so you can use the same files in another editor.
 
-This repository holds Margin's release downloads. The source is kept elsewhere.
+[Guide](https://tayler-id.github.io/margin-releases/) · [Features](https://github.com/tayler-id/margin-app#features) · [Source code](https://github.com/tayler-id/margin-app) · [Latest download](https://github.com/tayler-id/margin-releases/releases/latest) · [Release notes](https://tayler-id.github.io/margin-releases/#/whats-new)
 
-**Documentation:** every feature, with step by step instructions, at <https://tayler-id.github.io/margin-releases/>.
-
-## Install
-
-Margin needs macOS 26 or later.
+## Install and open Margin
 
 ```sh
-brew tap tayler-id/margin
-brew trust tayler-id/margin
-brew install --cask margin
+brew install --cask tayler-id/margin/margin
+open -a Margin
 ```
 
-Homebrew loads a cask from another person's tap only once you trust that tap. To update later, run `brew upgrade --cask margin`.
+Homebrew installs the signed, notarized app and adds the `margin` command to your path. You can also [download the zip](https://github.com/tayler-id/margin-releases/releases/latest), unzip it and drag Margin to Applications.
 
-Each build is signed with Developer ID and notarized by Apple, so it opens on its first launch.
+Choose **Use ~/Documents/Margin** or **Choose Folder…**, type `Groceries` and press **Command-Return**. Type `- [ ] Buy coffee` and press **Command-2** to see your first task in the preview. [Follow the walkthrough](https://tayler-id.github.io/margin-releases/#/install).
 
-Each release also lists its zip and the zip's SHA-256, under [Releases](https://github.com/tayler-id/margin-releases/releases).
+## Update
+
+Choose **Check for Updates…** in Margin's menu, or quit Margin and run both commands.
+
+```sh
+brew update
+brew upgrade --cask --greedy tayler-id/margin/margin
+```
+
+## Uninstall
+
+Run `brew uninstall --cask margin`. Your notes stay in their folder. The optional `--zap` flag also removes local snapshots and backups.
+
+[Installation help](https://tayler-id.github.io/margin-releases/#/troubleshooting) · [Report a bug](https://github.com/tayler-id/margin-app/issues/new/choose) · [Report a vulnerability](https://github.com/tayler-id/margin-app/security/advisories/new)
+
+## Verify a download
+
+Download the zip and the matching `.sha256` file from the [same release](https://github.com/tayler-id/margin-releases/releases/latest). In the folder containing both files, run the following command for 0.1.11.
+
+```sh
+shasum -a 256 -c Margin-0.1.11.zip.sha256
+```
+
+Check that it prints `Margin-0.1.11.zip: OK` before opening the archive.
+
+This repository hosts the downloads, the guide and the update feed. To build the app or contribute, use [tayler-id/margin-app](https://github.com/tayler-id/margin-app).
