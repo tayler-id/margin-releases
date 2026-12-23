@@ -1,10 +1,10 @@
 # Margin for Mac
 
-[![Margin for Mac with a harbour note open](https://tayler-id.github.io/margin-app/site/banner.jpg)](https://tayler-id.github.io/margin-app/)
+[![A SQL abbreviation and its CREATE TABLE preview in Margin for Mac](https://tayler-id.github.io/margin-app/site/banner.jpg)](https://tayler-id.github.io/margin-app/)
 
-Margin is a Markdown notebook for **macOS 26 Tahoe or later**. Press **Control-Option-N** in any app to find or write a note. Margin saves your notes in a folder you choose, so you can use the same files in another editor.
+Margin is a Markdown notebook for **macOS 26 Tahoe or later**. Press **Control-Option-N** in any app to find or write a note. Open a folder of Markdown files. Margin completes table and column names in SQL and expands HTML and CSS with Emmet.
 
-[Website](https://tayler-id.github.io/margin-app/) · [16-second tour](https://tayler-id.github.io/margin-app/site/tour.mp4) · [Live demo](https://tayler-id.github.io/margin-app/#demo) · [Guide](https://tayler-id.github.io/margin-releases/) · [Features](https://github.com/tayler-id/margin-app#features) · [Source code](https://github.com/tayler-id/margin-app) · [Latest download](https://github.com/tayler-id/margin-releases/releases/latest) · [Release notes](https://tayler-id.github.io/margin-releases/#/whats-new)
+[Website](https://tayler-id.github.io/margin-app/) · [16-second tour](https://tayler-id.github.io/margin-app/site/tour.mp4) · [Try SQL and Emmet](https://tayler-id.github.io/margin-app/#demo) · [Guide](https://tayler-id.github.io/margin-releases/) · [Features](https://github.com/tayler-id/margin-app#features) · [Source code](https://github.com/tayler-id/margin-app) · [Latest download](https://github.com/tayler-id/margin-releases/releases/latest) · [Release notes](https://tayler-id.github.io/margin-releases/#/whats-new)
 
 ## Install and open Margin
 
