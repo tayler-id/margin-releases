@@ -32,12 +32,12 @@ Run `brew uninstall --cask margin`. Your notes stay in their folder. The optiona
 
 ## Verify a download
 
-Download the zip and the matching `.sha256` file from the [same release](https://github.com/tayler-id/margin-releases/releases/latest). In the folder containing both files, run the following command for 0.1.11.
+Download the zip and the matching `.sha256` file from the [same release](https://github.com/tayler-id/margin-releases/releases/latest). In the folder containing both files, run the following command for 0.1.12.
 
 ```sh
-shasum -a 256 -c Margin-0.1.11.zip.sha256
+shasum -a 256 -c Margin-0.1.12.zip.sha256
 ```
 
-Check that it prints `Margin-0.1.11.zip: OK` before opening the archive.
+Check that it prints `Margin-0.1.12.zip: OK` before opening the archive.
 
 This repository hosts the downloads, the guide and the update feed. To build the app or contribute, use [tayler-id/margin-app](https://github.com/tayler-id/margin-app).
